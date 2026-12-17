@@ -1,0 +1,23 @@
+<svg preserveAspectRatio="none" overflow="visible" style="display: block;" width="382.644" height="356.801" viewBox="0 0 382.644 356.801" fill="none" xmlns="http://www.w3.org/2000/svg">
+<g id="Rectangle 6885" filter="url(#filter0_ddi_0_552)">
+<path d="M122.546 18.3402C122.546 10.9736 128.518 5.00188 135.884 5.00188H362.636C370.003 5.00188 375.974 10.9737 375.974 18.3402V330.124C375.974 337.49 370.003 343.462 362.636 343.462H20.0075C12.6409 343.462 6.66917 337.491 6.66917 330.124V196.741C6.66917 189.374 12.6409 183.402 20.0075 183.402H109.208C116.574 183.402 122.546 177.43 122.546 170.064V18.3402Z" fill="url(#paint0_linear_0_552)"/>
+</g>
+<defs>
+<filter id="filter0_ddi_0_552" x="0" y="0" width="382.644" height="356.801" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feOffset in="SourceAlpha" dy="2.5" result="lowered-cap"/>
+<feComposite in="SourceAlpha" in2="lowered-cap" operator="out" result="top-rim"/>
+<feFlood flood-color="#fff1e7" flood-opacity=".24"/>
+<feComposite in2="top-rim" operator="in"/>
+<feBlend in2="SourceGraphic" mode="normal" result="lit-cap"/>
+<feOffset in="SourceAlpha" dy="-5" result="raised-cap"/>
+<feComposite in="SourceAlpha" in2="raised-cap" operator="out" result="bottom-rim"/>
+<feFlood flood-color="#75290f" flood-opacity=".38"/>
+<feComposite in2="bottom-rim" operator="in"/>
+<feBlend in2="lit-cap" mode="normal"/>
+</filter>
+<linearGradient id="paint0_linear_0_552" x1="191.322" y1="-584.174" x2="191.322" y2="372.64" gradientUnits="userSpaceOnUse">
+<stop stop-color="#FF9264"/>
+<stop offset="1" stop-color="#FF4F04"/>
+</linearGradient>
+</defs>
+</svg>

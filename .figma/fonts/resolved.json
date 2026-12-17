@@ -1,0 +1,99 @@
+{
+  "resolved": [
+    {
+      "family": "Inter",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/Inter_1"
+      }
+    },
+    {
+      "family": "SF Pro",
+      "style": "Regular",
+      "font_style": "normal",
+      "font_weight": 400,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/SF-Pro_1"
+      }
+    },
+    {
+      "family": "Stack Sans Headline",
+      "style": "Light",
+      "font_style": "normal",
+      "font_weight": 300,
+      "format": "woff2",
+      "location": {
+        "type": "url",
+        "value": "https://static.figma.com/font/StackSansHeadline_wght__1"
+      }
+    }
+  ],
+  "blocked": [
+    {
+      "family": "SF Pro Display",
+      "style": "Medium",
+      "reason": "not_found"
+    },
+    {
+      "family": "SF Pro Display",
+      "style": "Semibold",
+      "reason": "not_found"
+    },
+    {
+      "family": "SF Pro Display",
+      "style": "Bold",
+      "reason": "not_found"
+    },
+    {
+      "family": "Bootzy TM",
+      "style": "Regular",
+      "reason": "not_found"
+    },
+    {
+      "family": "Inter Tight",
+      "style": "Regular",
+      "reason": "not_found"
+    },
+    {
+      "family": "TT Paplane",
+      "style": "Regular",
+      "reason": "not_found"
+    },
+    {
+      "family": "Inter Tight",
+      "style": "SemiBold",
+      "reason": "not_found"
+    },
+    {
+      "family": "Inter Tight",
+      "style": "ExtraBold",
+      "reason": "not_found"
+    },
+    {
+      "family": "Inter Tight",
+      "style": "Medium",
+      "reason": "not_found"
+    },
+    {
+      "family": "Inter Tight",
+      "style": "Bold",
+      "reason": "not_found"
+    },
+    {
+      "family": "Inter Tight",
+      "style": "ExtraBold Italic",
+      "reason": "not_found"
+    },
+    {
+      "family": "SF Pro Display",
+      "style": "Regular",
+      "reason": "not_found"
+    }
+  ]
+}

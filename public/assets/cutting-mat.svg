@@ -1,0 +1,158 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1920" height="1111" viewBox="0 0 1920 1111">
+  <defs>
+    <radialGradient id="surface" gradientUnits="userSpaceOnUse" cx="570" cy="775" r="730" gradientTransform="translate(0 59.45) scale(1 .9233)">
+      <stop stop-color="#b8b7b6"/>
+      <stop offset="0.35" stop-color="#aaa9a8"/>
+      <stop offset=".7" stop-color="#9a9998"/>
+      <stop offset="1" stop-color="#929190"/>
+    </radialGradient>
+    <pattern id="columns" x="63" width="32" height="1111" patternUnits="userSpaceOnUse">
+      <path d="M1 0v1111" stroke="#fff" stroke-opacity=".68" stroke-width="1.05"/>
+    </pattern>
+    <pattern id="rows" y="26" width="1920" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 1.35h1920" stroke="#fff" stroke-opacity=".75"/>
+    </pattern>
+    <pattern id="ruler" y="26" width="8" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 1.35h8m-8 3.2h5m-5 3.2h5m-5 3.2h5m-5 3.2h5m-5 3.2h6.5m-6.5 3.2h5m-5 3.2h5m-5 3.2h5m-5 3.2h5" stroke="#fff" stroke-opacity=".78" stroke-width=".85"/>
+    </pattern>
+    <pattern id="horizontal-ticks" x="79" width="32" height="12" patternUnits="userSpaceOnUse">
+      <path d="M1 0v12" stroke="#fff" stroke-opacity=".73"/>
+    </pattern>
+    <pattern id="vertical-ticks" y="10" width="13" height="32" patternUnits="userSpaceOnUse">
+      <path d="M0 1.35h13" stroke="#fff" stroke-opacity=".73"/>
+    </pattern>
+    <marker id="arrow" viewBox="0 0 8 6" refX="7.5" refY="3" markerWidth="8" markerHeight="6" orient="auto-start-reverse" markerUnits="userSpaceOnUse">
+      <path d="M0 0 8 3 0 6Z" fill="#f7f6f2"/>
+    </marker>
+    <path id="flag" d="M0 0h22v22Z" fill="#f7f6f2"/>
+    <path id="degree-tick" d="M0 -467v6"/>
+    <g id="degree-steps">
+      <use href="#degree-tick" transform="rotate(1)"/>
+      <use href="#degree-tick" transform="rotate(2)"/>
+      <use href="#degree-tick" transform="rotate(3)"/>
+      <use href="#degree-tick" transform="rotate(4)"/>
+    </g>
+    <g id="degree-segment">
+      <path d="M0 -467v19"/>
+      <use href="#degree-steps"/>
+      <path d="M0 -467v13" transform="rotate(5)"/>
+      <use href="#degree-steps" transform="rotate(5)"/>
+    </g>
+    <g id="ruler-numbers" font-family="Arial, sans-serif" font-size="14" text-anchor="middle">
+      <text x="0" y="32">38</text>
+      <text x="0" y="64">37</text>
+      <text x="0" y="96">36</text>
+      <text x="0" y="160">34</text>
+      <text x="0" y="192">33</text>
+      <text x="0" y="224">32</text>
+      <text x="0" y="256">31</text>
+      <text x="0" y="320">29</text>
+      <text x="0" y="352">28</text>
+      <text x="0" y="384">27</text>
+      <text x="0" y="416">26</text>
+      <text x="0" y="480">24</text>
+      <text x="0" y="512">23</text>
+      <text x="0" y="544">22</text>
+      <text x="0" y="576">21</text>
+      <text x="0" y="640">19</text>
+      <text x="0" y="672">18</text>
+      <text x="0" y="704">17</text>
+      <text x="0" y="736">16</text>
+      <text x="0" y="800">14</text>
+      <text x="0" y="832">13</text>
+      <text x="0" y="864">12</text>
+      <text x="0" y="896">11</text>
+      <text x="0" y="960">9</text>
+      <text x="0" y="992">8</text>
+      <text x="0" y="1024">7</text>
+      <text x="0" y="1056">6</text>
+      <g font-size="15" font-weight="bold">
+        <text x="0" y="128">35</text>
+        <text x="0" y="288">30</text>
+        <text x="0" y="448">25</text>
+        <text x="0" y="608">20</text>
+        <text x="0" y="768">15</text>
+        <text x="0" y="928">10</text>
+        <text x="0" y="1088">5</text>
+      </g>
+    </g>
+  </defs>
+  <path d="M0 0h1920v1111H0Z" fill="url(#surface)"/>
+  <path d="M63 0h1794v1111H63Z" fill="url(#columns)"/>
+  <path d="M60 0h1800v1111H60Z" fill="url(#rows)"/>
+  <g fill="none" stroke="#f9f8f5" stroke-width="2.1">
+    <path d="M192 0v1111M352 0v1111M512 0v1111M672 0v1111M832 0v1111M992 0v1111M1152 0v1111M1312 0v1111M1472 0v1111M1632 0v1111M1792 0v1111"/>
+    <path d="M60 123.35h1800m-1800 160h1800m-1800 160h1800m-1800 160h1800M128 763.35h1732M60 923.35h1800m-1800 160h1800"/>
+  </g>
+  <path d="M32 0h8v1111h-8Z" fill="url(#ruler)"/>
+  <path d="M32 0h8v1111h-8Z" fill="url(#ruler)" transform="translate(1920) scale(-1 1)"/>
+  <path d="M32 0v1111m1856-1111v1111" stroke="#f7f6f2" stroke-width="1.1"/>
+  <path d="M64 597.35h1792v12H64Z" fill="url(#horizontal-ticks)"/>
+  <path d="M985.5 0h13v1111h-13Z" fill="url(#vertical-ticks)"/>
+  <g fill="#f7f6f2">
+    <use href="#ruler-numbers" x="49"/>
+    <use href="#ruler-numbers" x="1871"/>
+  </g>
+  <g fill="none" stroke="#f7f6f2" stroke-opacity=".85" stroke-width="1.1">
+    <path d="M365 0 67 1111M1275 0 164 1111M645 0l1111 1111M528 1111 1856 755"/>
+    <path d="M599 0l1111 1111M735 0l1111 1111M750 0 108.5 1111M263 1111 1856 191.5" stroke-dasharray="3 2"/>
+  </g>
+  <g font-family="Arial, sans-serif" font-size="13" fill="#f7f6f2">
+    <g fill="none" stroke="#f7f6f2" stroke-width="1.1" marker-start="url(#arrow)" marker-end="url(#arrow)">
+      <path d="M672 27 Q704 -6 736 27"/>
+      <path d="M928 283 Q960 250 992 283"/>
+      <path d="M1184 539 Q1216 506 1248 539"/>
+      <path d="M1482 837 Q1514 804 1546 837"/>
+    </g>
+    <g text-anchor="middle">
+      <text x="704" y="8">75°</text>
+      <text x="960" y="264">90°</text>
+      <text x="1216" y="520">105°</text>
+      <text x="1514" y="818">120°</text>
+      <g transform="translate(838 147) rotate(-45)">
+        <path d="M-32 0h64" fill="none" stroke="#f7f6f2" stroke-width="1.1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+        <text y="-3">2CM</text>
+      </g>
+      <g transform="translate(863 249) rotate(-45)">
+        <path d="M-16 0h32" fill="none" stroke="#f7f6f2" stroke-width="1.1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+        <text y="-3">1CM</text>
+      </g>
+      <g transform="translate(1317 626) rotate(-45)">
+        <path d="M-32 0h64" fill="none" stroke="#f7f6f2" stroke-width="1.1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+        <text y="-3">2CM</text>
+      </g>
+      <g transform="translate(1434 808) rotate(-45)">
+        <path d="M-16 0h32" fill="none" stroke="#f7f6f2" stroke-width="1.1" marker-start="url(#arrow)" marker-end="url(#arrow)"/>
+        <text y="-3">1CM</text>
+      </g>
+      <text x="1841" y="207">30°</text>
+      <text x="1841" y="765">15°</text>
+    </g>
+    <g font-size="12" font-weight="bold" fill="#979694" stroke="#f7f6f2" stroke-width=".8" paint-order="stroke">
+      <g transform="translate(1353 293)"><use href="#flag" stroke="none"/><text x="2" y="14">A3</text></g>
+      <g transform="translate(960 572)"><use href="#flag" stroke="none"/><text x="2" y="14">A4</text></g>
+      <g transform="translate(682 770)"><use href="#flag" stroke="none"/><text x="2" y="14">A5</text></g>
+      <g transform="translate(483 908)"><use href="#flag" stroke="none"/><text x="2" y="14">A6</text></g>
+    </g>
+    <g transform="translate(43 1230)" text-anchor="middle">
+      <g fill="none" stroke="#f7f6f2" stroke-width="1.05">
+        <path d="M0 -467a467 467 0 0 1 451.085 346.13"/>
+        <use href="#degree-segment"/>
+        <use href="#degree-segment" transform="rotate(10)"/>
+        <use href="#degree-segment" transform="rotate(20)"/>
+        <use href="#degree-segment" transform="rotate(30)"/>
+        <use href="#degree-segment" transform="rotate(40)"/>
+        <use href="#degree-segment" transform="rotate(50)"/>
+        <use href="#degree-segment" transform="rotate(60)"/>
+        <use href="#degree-segment" transform="rotate(70)"/>
+      </g>
+      <g transform="rotate(10)"><text y="-470">80</text><text y="-420">100</text></g>
+      <g transform="rotate(20)"><text y="-470">70</text><text y="-420">110</text></g>
+      <g transform="rotate(30)"><text y="-470">60</text><text y="-420">120</text></g>
+      <g transform="rotate(40)"><text y="-470">50</text><text y="-420">130</text></g>
+      <g transform="rotate(50)"><text y="-470">40</text><text y="-420">140</text></g>
+      <g transform="rotate(60)"><text y="-470">30</text><text y="-420">150</text></g>
+      <g transform="rotate(70)"><text y="-470">20</text><text y="-420">160</text></g>
+    </g>
+  </g>
+</svg>

@@ -1,0 +1,17 @@
+{
+  "title": "Kurt Deduyo",
+  "description": "An interactive portfolio showcases creative work and contact details, with a playful animated keyboard experience for engaging with the designer.",
+  "robots": {
+    "index": true
+  },
+  "icons": {
+    "icon": "/.figma/make/favicon.png"
+  },
+  "openGraph": {
+    "image": "/.figma/make/social-image.png"
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
